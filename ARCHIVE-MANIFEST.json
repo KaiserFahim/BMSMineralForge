@@ -1,0 +1,29 @@
+{
+  "name": "BMSMineralForge",
+  "repo": "BMSMineralForge",
+  "version": "1.0.0",
+  "live": true,
+  "artifact": "artifacts/BMSMineralForge-1.0.0.jar",
+  "sha256": "4d946b51ef99e664fe225aaad63ed25304f4b42ba7005a92c4a918e8748fe145",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/mineralforge/BMSMineralForge",
+      "source": "G:\\CodexWork\\custom-repairs-20261127\\BMSMineralForge.java",
+      "sha256": "0d51e3b70c18a50664804196add69d26103e99cbe3702303963971fa05017abc",
+      "alternatives": [
+        "G:\\CodexWork\\forge-lava-20261126\\BMSMineralForge.java",
+        "G:\\CodexWork\\key-subcategories-20261126\\BMSMineralForge.java",
+        "G:\\CodexWork\\custom-items-forge-20261126\\BMSMineralForge.java",
+        "G:\\CodexWork\\fertilizers-forge-20261126\\BMSMineralForge.java",
+        "G:\\CodexWork\\mineral-forging-20261126\\BMSMineralForge.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\custom-repairs-20261127\\BMSMineralForge-ready.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

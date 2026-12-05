@@ -1,0 +1,88 @@
+tiers:
+- mythril
+- silver
+- malachite
+display-names:
+  mythril: Mythril
+  silver: Argent
+  malachite: Malachite
+categories:
+  mythril: bms_mythril
+  silver: bms_silver
+  malachite: bms_malachite
+components-category: bms_components
+native-armor-reference:
+  netherite: 20
+  mythril: 22
+  silver: 26
+  malachite: 30
+external-recipes:
+  bms_keys:
+    dungeon_hellz:
+      source: dungeon-key
+      id: Hellz
+    dungeon_shaldornkeep:
+      source: dungeon-key
+      id: shaldornkeep
+    dungeon_snowcloak:
+      source: dungeon-key
+      id: snowcloak
+    boss_soul_knight:
+      source: boss-key
+      id: soul_knight
+    boss_mega_warden:
+      source: boss-key
+      id: mega_warden
+    boss_herobrine:
+      source: boss-key
+      id: herobrine
+    boss_toro_wither:
+      source: boss-key
+      id: toro_wither
+    boss_fallen_devastator:
+      source: boss-key
+      id: fallen_devastator
+    boss_celestial_thunderlord:
+      source: boss-key
+      id: celestial_thunderlord
+  bms_arsenal:
+    arsenal_assassin:
+      source: mythic
+      id: BMS_AC_ASSASSIN_awakened_assassin_duskblade
+    arsenal_warrior:
+      source: mythic
+      id: BMS_AC_WARRIOR_awakened_warrior_brutesword
+    arsenal_archer:
+      source: mythic
+      id: BMS_AC_ARCHER_awakened_archer_galebow
+    arsenal_cleric:
+      source: mythic
+      id: BMS_AC_CLERIC_awakened_cleric_faithcrusher
+    arsenal_martial_artist:
+      source: mythic
+      id: BMS_AC_MARTIAL_ARTIST_awakened_martial_artist_tigerfist
+    arsenal_necromancer:
+      source: mythic
+      id: BMS_AC_NECROMANCER_awakened_necromancer_necrostaff
+preset-weapon-time-seconds: 86400
+preset-key-time-seconds: 1800
+key-difficulty:
+  dungeon_snowcloak: Medium
+  dungeon_shaldornkeep: Medium
+  dungeon_hellz: Hard
+  boss_soul_knight: Standard
+  boss_toro_wither: Standard
+  boss_fallen_devastator: Standard
+  boss_mega_warden: Challenging
+  boss_herobrine: Challenging
+  boss_celestial_thunderlord: Challenging
+key-times-seconds:
+  dungeon_snowcloak: 1800
+  dungeon_shaldornkeep: 1800
+  dungeon_hellz: 3600
+  boss_soul_knight: 1800
+  boss_toro_wither: 1800
+  boss_fallen_devastator: 1800
+  boss_mega_warden: 2700
+  boss_herobrine: 2700
+  boss_celestial_thunderlord: 2700

@@ -1,0 +1,19 @@
+name: BMSMineralForge
+version: 1.0.0
+main: bms.mineralforge.BMSMineralForge
+api-version: '26.2'
+depend:
+- Forging999
+- ItemsAdder
+commands:
+  mineralforgeadmin:
+    description: Mineral forge integration diagnostics
+    permission: bms.mineralforge.admin
+permissions:
+  bms.mineralforge.admin:
+    default: op
+softdepend:
+- MythicMobs
+- MythicCrucible
+- BMSDungeonGates
+- BMSBossRuns
